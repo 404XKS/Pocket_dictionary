@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pocket Dictionary</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="search-panel" aria-label="Dictionary search">
+        <div class="brand-row">
+          <div class="mark" aria-hidden="true">Aa</div>
+          <div>
+            <h1>Pocket Dictionary</h1>
+            <p>Phonetics, audio, meanings, and synonyms in one quiet place.</p>
+          </div>
+        </div>
+
+        <form class="search-form" id="searchForm">
+          <label class="sr-only" for="wordInput">Search a word</label>
+          <input
+            id="wordInput"
+            name="word"
+            type="search"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Search a word..."
+            value="serene"
+          />
+          <button class="icon-button search-button" type="submit" aria-label="Search">
+            <span aria-hidden="true">⌕</span>
+          </button>
+        </form>
+
+        <div class="quick-words" aria-label="Suggested words">
+          <button type="button" data-word="luminous">luminous</button>
+          <button type="button" data-word="mellifluous">mellifluous</button>
+          <button type="button" data-word="sonder">sonder</button>
+        </div>
+      </section>
+
+      <section class="result-panel" aria-live="polite">
+        <div class="status" id="status">Ready when you are.</div>
+
+        <article class="word-card" id="wordCard">
+          <div class="word-header">
+            <div>
+              <p class="eyebrow" id="sourceLabel">Dictionary entry</p>
+              <h2 id="wordTitle">serene</h2>
+              <div class="phonetics" id="phonetics">/səˈriːn/</div>
+            </div>
+            <button class="audio-button" id="audioButton" type="button" aria-label="Play pronunciation">
+              <span aria-hidden="true">♪</span>
+            </button>
+          </div>
+
+          <div class="section-block">
+            <div class="section-title">Meanings</div>
+            <div class="meanings" id="meanings"></div>
+          </div>
+
+          <div class="section-block">
+            <div class="section-title">Synonyms</div>
+            <div class="synonyms" id="synonyms"></div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
