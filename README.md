@@ -24,7 +24,8 @@ A modern and aesthetic vocabulary learning web application that helps users disc
 
 ## 📸 Preview
 
-![Pocket Dictionary Dashboard](./preview.png)
+<img width="892" height="411" alt="image" src="https://github.com/user-attachments/assets/8ceff44c-a1dc-4ae6-ae10-8f0b3b0782b8" />
+
 
 ---
 
