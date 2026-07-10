@@ -1,0 +1,237 @@
+Build and integrate the following features into my Pocket Dictionary project. Keep the UI modern, responsive, and polished. Do **not** use AI APIs or AI-generated content. Everything should work using the existing database and application logic.
+
+## 1. 📅 Word of the Day
+
+Create a dedicated **Word of the Day** system.
+
+Requirements:
+
+* Display today's featured word on the home page.
+* Show:
+
+  * Word
+  * Pronunciation
+  * Part of speech
+  * Definition
+  * Example sentence
+  * Synonyms
+  * Difficulty level
+* Automatically change once every 24 hours.
+* Never repeat the same word until all words have been used.
+* Allow users to bookmark today's word.
+* Maintain a history of previous "Words of the Day."
+
+---
+
+## 2. 🎲 Random Word Generator
+
+Create a random word feature.
+
+Requirements:
+
+* "Generate Random Word" button.
+* Smooth card animation when generating.
+* Avoid repeating recently generated words.
+* Optional filters:
+
+  * Difficulty
+  * Part of speech
+  * Topic
+* Allow users to save generated words directly.
+
+---
+
+## 3. 📈 Vocabulary Heatmap
+
+Create a GitHub-style contribution calendar.
+
+Requirements:
+
+* Show daily learning activity.
+* Different color intensity based on words learned.
+* Hover tooltip showing:
+
+  * Date
+  * Words learned
+  * Searches performed
+  * Quiz score (if available)
+* Statistics:
+
+  * Current streak
+  * Longest streak
+  * Total active days
+  * Monthly progress
+* Responsive design.
+
+---
+
+## 4. 🏅 Milestones & Achievements
+
+Create a complete achievements system.
+
+Example achievements:
+
+* First Word Saved
+* 10 Words Learned
+* 50 Words Learned
+* 100 Words Learned
+* 500 Searches
+* 7-Day Streak
+* 30-Day Streak
+* Quiz Master
+* Explorer (searched every part of speech)
+* Vocabulary Collector
+
+Requirements:
+
+* Animated unlock popup.
+* Achievement gallery.
+* Progress bars for locked achievements.
+* XP reward system.
+* User level based on XP.
+
+---
+
+## 5. 📦 Export / Import Vocabulary
+
+Allow users to back up their saved vocabulary.
+
+Export:
+
+* CSV
+* JSON
+
+Include:
+
+* Word
+* Meaning
+* Notes
+* Tags
+* Date Saved
+* Mastered status
+* Difficulty
+
+Import:
+
+* CSV
+* JSON
+* Validate imported files.
+* Prevent duplicate words.
+* Show import summary:
+
+  * Imported
+  * Skipped
+  * Duplicates
+  * Errors
+
+---
+
+## 6. 📖 Reading Mode
+
+Create a distraction-free reading mode.
+
+Requirements:
+
+* User pastes any article or text.
+* Automatically highlight words that exist in the user's saved vocabulary.
+* Clicking a highlighted word opens a side panel with:
+
+  * Definition
+  * Pronunciation
+  * Notes
+  * Tags
+* Reading statistics:
+
+  * Total words
+  * Highlighted words
+  * Estimated reading time
+* Light and Dark mode support.
+
+---
+
+## 7. 🔍 Advanced Filters
+
+Improve dictionary search.
+
+Filters:
+
+* Part of Speech
+* Difficulty
+* Frequency
+* Topic
+* Alphabetical
+* Recently Added
+* Bookmarked
+* Learned
+* Unlearned
+
+Requirements:
+
+* Multiple filters can be combined.
+* Instant filtering without page reload.
+* Clear All Filters button.
+* Save last used filters.
+
+---
+
+## 8. 🧾 Personal Notes
+
+Every saved word should support notes.
+
+Requirements:
+
+* Rich text notes (bold, italic, lists).
+* Edit anytime.
+* Auto-save.
+* Search inside notes.
+* Timestamp edits.
+* Character counter.
+* Notes appear on the word details page.
+
+---
+
+# Dashboard Enhancements
+
+Update the user dashboard to include:
+
+* Vocabulary Heatmap
+* XP
+* User Level
+* Current Streak
+* Longest Streak
+* Total Saved Words
+* Total Learned Words
+* Recent Activity
+* Achievement Progress
+* Word of the Day
+* Random Word button
+* Monthly Statistics
+
+---
+
+# UI / UX
+
+* Responsive for desktop, tablet, and mobile.
+* Smooth animations and transitions.
+* Accessible design with proper keyboard navigation.
+* Modern card-based layout.
+* Consistent typography and spacing.
+* Dark and Light themes.
+* Loading skeletons where appropriate.
+* Toast notifications for success and error actions.
+* Empty states with helpful messaging.
+
+---
+
+# Technical Requirements
+
+* Use clean, modular, reusable components.
+* Follow best coding practices.
+* Keep the codebase organized and maintainable.
+* Ensure good performance for large vocabularies.
+* Prevent duplicate records.
+* Handle edge cases and invalid inputs gracefully.
+* Persist all user data in the database.
+* Fully integrate these features with the existing authentication and user profile system without breaking current functionality.
+
+The final result should feel like a polished, production-ready vocabulary learning application rather than a basic dictionary.

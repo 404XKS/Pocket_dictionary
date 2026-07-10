@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pocket Dictionary</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Mobile header -->
+  <header class="mobile-header">
+    <button class="btn btn-ghost" id="nav-mobile-toggle" aria-label="Menu">☰</button>
+    <span class="mobile-logo">Aa Pocket Dictionary</span>
+    <button class="btn btn-ghost" id="theme-toggle-mobile" aria-label="Toggle theme">🌙</button>
+  </header>
+
+  <div class="app-root">
+
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">Aa</div>
+        <div class="brand-text">
+          <div class="brand-name">Pocket Dictionary</div>
+          <div class="brand-tagline">Vocabulary Learning</div>
+        </div>
+      </div>
+
+      <ul class="sidebar-nav" role="list">
+        <li><button class="nav-item" data-view="dashboard">
+          <span class="nav-icon">🏠</span><span class="nav-label">Dashboard</span>
+        </button></li>
+        <li><button class="nav-item" data-view="dictionary">
+          <span class="nav-icon">🔍</span><span class="nav-label">Dictionary</span>
+        </button></li>
+        <li><button class="nav-item" data-view="wotd">
+          <span class="nav-icon">📅</span><span class="nav-label">Word of the Day</span>
+        </button></li>
+        <li><button class="nav-item" data-view="random">
+          <span class="nav-icon">🎲</span><span class="nav-label">Random Word</span>
+        </button></li>
+        <li><button class="nav-item" data-view="vocabulary">
+          <span class="nav-icon">📚</span><span class="nav-label">My Vocabulary</span>
+        </button></li>
+        <li><button class="nav-item" data-view="heatmap">
+          <span class="nav-icon">📈</span><span class="nav-label">Activity</span>
+        </button></li>
+        <li><button class="nav-item" data-view="achievements">
+          <span class="nav-icon">🏅</span><span class="nav-label">Achievements</span>
+        </button></li>
+        <li><button class="nav-item" data-view="reading">
+          <span class="nav-icon">📖</span><span class="nav-label">Reading Mode</span>
+        </button></li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-ghost theme-btn" id="theme-toggle" aria-label="Toggle theme">🌙 Toggle Theme</button>
+      </div>
+    </nav>
+
+    <!-- Main content -->
+    <main class="main-content" id="main-content">
+      <div id="view-dashboard"    class="view"></div>
+      <div id="view-dictionary"   class="view"></div>
+      <div id="view-wotd"         class="view"></div>
+      <div id="view-random"       class="view"></div>
+      <div id="view-vocabulary"   class="view"></div>
+      <div id="view-heatmap"      class="view"></div>
+      <div id="view-achievements" class="view"></div>
+      <div id="view-reading"      class="view"></div>
+    </main>
+
+  </div>
+
+  <!-- Toast container -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Achievement unlock popup -->
+  <div id="achievement-popup" class="achievement-popup hidden" role="alert"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
